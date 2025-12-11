@@ -1,0 +1,143 @@
+﻿Task 1: Identify tables that contain zero rows.
+Estimate: scanning all user tables for row counts...
+
+Progress: 1/212 (0%)
+Progress: 2/212 (1%)
+Progress: 4/212 (2%)
+Progress: 6/212 (3%)
+Progress: 8/212 (4%)
+Progress: 10/212 (5%)
+Progress: 12/212 (6%)
+Progress: 14/212 (7%)
+Progress: 16/212 (8%)
+Progress: 19/212 (9%)
+Progress: 21/212 (10%)
+Progress: 23/212 (11%)
+Progress: 25/212 (12%)
+Progress: 27/212 (13%)
+Progress: 29/212 (14%)
+Progress: 31/212 (15%)
+Progress: 33/212 (16%)
+Progress: 35/212 (17%)
+Progress: 38/212 (18%)
+Progress: 40/212 (19%)
+Progress: 42/212 (20%)
+Progress: 44/212 (21%)
+Progress: 46/212 (22%)
+Progress: 48/212 (23%)
+Progress: 50/212 (24%)
+Progress: 52/212 (25%)
+Progress: 55/212 (26%)
+Progress: 57/212 (27%)
+Progress: 59/212 (28%)
+Progress: 61/212 (29%)
+Progress: 63/212 (30%)
+Progress: 65/212 (31%)
+Progress: 67/212 (32%)
+Progress: 69/212 (33%)
+Progress: 72/212 (34%)
+Progress: 74/212 (35%)
+Progress: 76/212 (36%)
+Progress: 78/212 (37%)
+Progress: 80/212 (38%)
+Progress: 82/212 (39%)
+Progress: 84/212 (40%)
+Progress: 86/212 (41%)
+Progress: 88/212 (42%)
+Progress: 91/212 (43%)
+Progress: 93/212 (44%)
+Progress: 95/212 (45%)
+Progress: 97/212 (46%)
+Progress: 99/212 (47%)
+Progress: 101/212 (48%)
+Progress: 103/212 (49%)
+Progress: 105/212 (50%)
+Progress: 108/212 (51%)
+Progress: 110/212 (52%)
+Progress: 112/212 (53%)
+Progress: 114/212 (54%)
+Progress: 116/212 (55%)
+Progress: 118/212 (56%)
+Progress: 120/212 (57%)
+Progress: 122/212 (58%)
+Progress: 125/212 (59%)
+Progress: 127/212 (60%)
+Progress: 129/212 (61%)
+Progress: 131/212 (62%)
+Progress: 133/212 (63%)
+Progress: 135/212 (64%)
+Progress: 137/212 (65%)
+Progress: 139/212 (66%)
+Progress: 141/212 (67%)
+Progress: 144/212 (68%)
+Progress: 146/212 (69%)
+Progress: 148/212 (70%)
+Progress: 150/212 (71%)
+Progress: 152/212 (72%)
+Progress: 154/212 (73%)
+Progress: 156/212 (74%)
+Progress: 158/212 (75%)
+Progress: 161/212 (76%)
+Progress: 163/212 (77%)
+Progress: 165/212 (78%)
+Progress: 167/212 (79%)
+Progress: 169/212 (80%)
+Progress: 171/212 (81%)
+Progress: 173/212 (82%)
+Progress: 175/212 (83%)
+Progress: 178/212 (84%)
+Progress: 180/212 (85%)
+Progress: 182/212 (86%)
+Progress: 184/212 (87%)
+Progress: 186/212 (88%)
+Progress: 188/212 (89%)
+Progress: 190/212 (90%)
+Progress: 192/212 (91%)
+Progress: 194/212 (92%)
+Progress: 197/212 (93%)
+Progress: 199/212 (94%)
+Progress: 201/212 (95%)
+Progress: 203/212 (96%)
+Progress: 205/212 (97%)
+Progress: 207/212 (98%)
+Progress: 209/212 (99%)
+Progress: 211/212 (100%)
+
+
+Empty tables found:
+- [dbo].[T_AUDIT_LABELLING_DEVICES]
+- [dbo].[T_AUDIT_LABELLING_PRODUCTS]
+- [dbo].[T_AUDIT_LOOKUP_LANG]
+- [dbo].[T_AUDIT_MANUF_STUDY]
+- [dbo].[T_AUDIT_PRODUCT_BHVR]
+- [dbo].[T_AUDIT_PRODUCT_CONTACTS]
+- [dbo].[T_AUDIT_PRODUCT_COUNTRIES]
+- [dbo].[T_AUDIT_PRODUCTS_SUBSTANCE]
+- [dbo].[T_AUDIT_REPROCESSOR]
+- [dbo].[T_AUDIT_USERS]
+- [dbo].[T_AUDIT_USERS_ROLES]
+- [dbo].[T_CASE_LINKED_TMP]
+- [dbo].[T_CUBE_LOOKUP]
+- [dbo].[T_EMAIL_INCOMING]
+- [dbo].[T_LABELLING_DEVICES]
+- [dbo].[T_LABELLING_IMPORT]
+- [dbo].[T_LABELLING_PRODUCTS]
+- [dbo].[T_MEDRA_HIERARCHY_LOAD]
+- [dbo].[T_MEDRA_HLGT_HLT_LOAD]
+- [dbo].[T_MEDRA_HLGT_LOAD]
+- [dbo].[T_MEDRA_HLT_LOAD]
+- [dbo].[T_MEDRA_HLT_PT_LOAD]
+- [dbo].[T_MEDRA_LLT_LOAD]
+- [dbo].[T_MEDRA_PT_LOAD]
+- [dbo].[T_MEDRA_SMQ_CONTENT_LOAD]
+- [dbo].[T_MEDRA_SMQ_LIST_LOAD]
+- [dbo].[T_MEDRA_SOC_HLGT_LOAD]
+- [dbo].[T_MEDRA_SOC_LOAD]
+- [dbo].[T_REPORT_DEFINITION]
+- [dbo].[T_TASK_ATTEMPTS]
+- [dbo].[T_TEST]
+- [dbo].[T_VEDRA_LOAD]
+
+Completed. Empty tables: 32 of 212 scanned.
+
+All tasks completed.

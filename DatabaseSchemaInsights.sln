@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseSchemaInsights", "DatabaseSchemaInsights.csproj", "{3FE31FAD-0414-976A-8D28-284F412BDBF2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FE31FAD-0414-976A-8D28-284F412BDBF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FE31FAD-0414-976A-8D28-284F412BDBF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FE31FAD-0414-976A-8D28-284F412BDBF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FE31FAD-0414-976A-8D28-284F412BDBF2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BD4D308C-0153-4961-B6F0-6DF533D5A3D6}
+	EndGlobalSection
+EndGlobal
